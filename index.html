@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="header">
+  <h1>✨ Your Daily Habits</h1>
+  <p>Stay consistent, build your dream life 💕</p>
+</div>
+
+<!-- Progress Section -->
+<div class="progress-box">
+  <h3>Today's Progress</h3>
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: {{ percent or 0 }}%"></div>
+  </div>
+  <p>{{ percent or 0 }}% Completed</p>
+</div>
+
+<!-- Add Habit Form -->
+<form method="POST" action="{{ url_for('add_habit') }}" class="habit-form">
+  <input name="name" placeholder="Enter new habit..." required>
+
+  <select name="category" required>
+    <option value="" disabled selected>Select Category</option>
+    <option value="Health">Health</option>
+    <option value="Study">Study</option>
+    <option value="Personal">Personal</option>
+  </select>
+
+  <button type="submit">➕ Add Habit</button>
+</form>
+
+<!-- Habit List -->
+<div class="habit-grid">
+
+{% if habits %}
+  {% for habit in habits %}
+    <div class="habit-card">
+      <h3>{{ habit.name }}</h3>
+      <span class="tag">{{ habit.category }}</span>
+
+      <div class="actions">
+        <!-- Complete -->
+        <a href="{{ url_for('complete', id=habit.id) }}" onclick="celebrate()">✔️</a>
+
+        <!-- Delete -->
+        <a href="{{ url_for('delete', id=habit.id) }}" onclick="return confirm('Delete this habit?')">🗑️</a>
+      </div>
+    </div>
+  {% endfor %}
+{% else %}
+  <p class="empty">No habits yet. Start by adding one 💖</p>
+{% endif %}
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,125 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #ffe6f0, #f0f8ff);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #ffb6c1;
+  color: white;
+}
+
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+}
+
+/* Container */
+.container {
+  padding: 30px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+}
+
+/* Progress */
+.progress-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  width: 60%;
+  text-align: center;
+}
+
+.progress-bar {
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: #ff69b4;
+  height: 10px;
+}
+
+/* Form */
+.habit-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px;
+}
+
+.habit-form input, select {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.habit-form button {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+/* Habit Cards */
+.habit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.habit-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.tag {
+  background: #ffd6e7;
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* Planner */
+.planner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  gap: 15px;
+}
+
+.planner-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Achievements */
+.achievement-box {
+  text-align: center;
+}
+
+.big {
+  font-size: 40px;
+}
+
+.badge {
+  display: inline-block;
+  background: gold;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px;
+}

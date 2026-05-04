@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="section-title">🏆 Achievements</h2>
+
+<div class="achievement-box">
+  <h3>🔥 Current Streak</h3>
+  <p class="big">{{ streak }} days</p>
+</div>
+
+<div class="badges">
+  {% if streak >= 7 %}
+    <div class="badge">🥉 7-Day Streak</div>
+  {% endif %}
+
+  {% if streak >= 30 %}
+    <div class="badge">🥇 30-Day Master</div>
+  {% endif %}
+</div>
+
+{% endblock %}
